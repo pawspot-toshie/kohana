@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flower Shop 來葉な｜太宰府市・都府楼前の花屋</title>
+<meta name="description" content="福岡県太宰府市の花屋「Flower Shop 來葉な」。フラワー装飾技能士1級の代表が、お一人おひとりのご予算とご要望に寄り添ったオーダーメイドの花束・フラワーアレンジメントをお作りします。西鉄都府楼前駅徒歩1分。">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500;600&family=Zen+Kaku+Gothic+New:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --paper: #FBF8F4;
+  --ivory: #F5EFE6;
+  --sand: #E8DDD0;
+  --sage: #8B9D7E;
+  --sage-deep: #5C6F50;
+  --sage-light: #C4D0BB;
+  --rose: #C8927E;
+  --rose-deep: #9D6F5E;
+  --rose-light: #E8D4C8;
+  --bark: #6B5544;
+  --bark-light: #9B8674;
+  --ink: #2D2620;
+  --gold: #B89968;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Zen Kaku Gothic New', 'Noto Serif JP', sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.7;
+}
+
+/* ── Navigation ── */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  padding: 1.4rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.5s ease;
+  background: transparent;
+}
+
+nav.scrolled {
+  background: rgba(251, 248, 244, 0.96);
+  backdrop-filter: blur(12px);
+  padding: 0.9rem 3rem;
+  box-shadow: 0 1px 30px rgba(0,0,0,0.04);
+}
+
+.nav-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.nav-logo span {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 0.85rem;
+  font-weight: 300;
+  margin-left: 0.5rem;
+  color: var(--bark-light);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.8rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--bark);
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 1px;
+  background: var(--sage);
+  transition: all 0.4s ease;
+  transform: translateX(-50%);
+}
+
+.nav-links a:hover::after { width: 100%; }
+
+/* ── Hero ── */
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 5rem 6rem;
+  position: relative;
+  z-index: 2;
+  background: var(--paper);
+  animation: slideIn 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+  margin-bottom: 2.5rem;
+  font-style: italic;
+}
+
+.hero-eyebrow::before, .hero-eyebrow::after {
+  content: '';
+  width: 30px;
+  height: 1px;
+  background: var(--sage);
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3rem, 6.5vw, 5.5rem);
+  font-weight: 300;
+  line-height: 1.05;
+  color: var(--ink);
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.02em;
+}
+
+.hero-jp {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  font-weight: 300;
+  color: var(--bark);
+  letter-spacing: 0.4em;
+  margin-bottom: 2.5rem;
+}
+
+.hero-tagline {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--bark);
+  margin-bottom: 1rem;
+  letter-spacing: 0.1em;
+}
+
+.hero-desc {
+  font-size: 0.9rem;
+  line-height: 2.2;
+  color: var(--bark-light);
+  font-weight: 300;
+  max-width: 420px;
+  margin-bottom: 3rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: var(--sage-deep);
+  color: var(--paper);
+  padding: 1.1rem 2.5rem;
+  border-radius: 0;
+  text-decoration: none;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.18em;
+  font-weight: 400;
+  transition: all 0.4s ease;
+  border: 1px solid var(--sage-deep);
+}
+
+.btn-primary:hover {
+  background: transparent;
+  color: var(--sage-deep);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--bark);
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  border-bottom: 1px solid var(--bark-light);
+  padding-bottom: 4px;
+  transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+  color: var(--sage-deep);
+  border-color: var(--sage-deep);
+}
+
+.hero-image {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--ivory);
+}
+
+.hero-image::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 60%, rgba(251, 248, 244, 0.3));
+}
+
+.hero-meta {
+  position: absolute;
+  bottom: 3rem;
+  right: 3rem;
+  text-align: right;
+  z-index: 3;
+  background: rgba(251, 248, 244, 0.92);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem 2rem;
+  border-left: 2px solid var(--sage);
+}
+
+.hero-meta-label {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  color: var(--sage-deep);
+  margin-bottom: 0.3rem;
+}
+
+.hero-meta-value {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 0.85rem;
+  color: var(--ink);
+  font-weight: 400;
+}
+
+/* ── Section common ── */
+section { padding: 8rem 2rem; }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-eyebrow {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.45em;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 300;
+  color: var(--ink);
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+
+.section-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 300;
+  color: var(--bark-light);
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+/* ── About ── */
+.about {
+  background: var(--paper);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+.about-image {
+  position: relative;
+  aspect-ratio: 3/4;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--ivory);
+}
+
+.about-image::after {
+  content: '';
+  position: absolute;
+  top: -30px;
+  left: -30px;
+  width: 80px;
+  height: 80px;
+  border: 1px solid var(--sage);
+  z-index: -1;
+}
+
+.about-content .section-en { margin-bottom: 0.5rem; }
+
+.about-text {
+  font-size: 0.95rem;
+  line-height: 2.3;
+  color: var(--bark);
+  font-weight: 300;
+  margin-bottom: 1.8rem;
+}
+
+.about-quote {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1.05rem;
+  color: var(--ink);
+  font-weight: 400;
+  padding: 1.5rem 0 1.5rem 2rem;
+  border-left: 2px solid var(--sage);
+  margin: 2rem 0;
+  line-height: 2;
+  letter-spacing: 0.05em;
+}
+
+.cert-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: var(--ivory);
+  padding: 1.5rem 2rem;
+  margin-top: 2rem;
+}
+
+.cert-seal {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-family: 'Cormorant Garamond', serif;
+  color: white;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.cert-text {
+  flex: 1;
+}
+
+.cert-title {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+
+.cert-desc {
+  font-size: 0.78rem;
+  color: var(--bark-light);
+  line-height: 1.7;
+}
+
+/* ── Services ── */
+.services {
+  background: var(--ivory);
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.service-card {
+  background: var(--paper);
+  padding: 0;
+  transition: all 0.5s ease;
+  position: relative;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 60px -20px rgba(45, 38, 32, 0.15);
+}
+
+.service-image {
+  width: 100%;
+  aspect-ratio: 4/5;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--sand);
+}
+
+.service-body {
+  padding: 2rem 1.8rem;
+  text-align: center;
+}
+
+.service-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.4em;
+  color: var(--gold);
+  margin-bottom: 0.8rem;
+}
+
+.service-card h3 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.1em;
+}
+
+.service-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--bark-light);
+  margin-bottom: 1.2rem;
+}
+
+.service-card p {
+  font-size: 0.85rem;
+  line-height: 1.9;
+  color: var(--bark);
+  font-weight: 300;
+  margin-bottom: 1.2rem;
+}
+
+.service-price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.9rem;
+  color: var(--sage-deep);
+  letter-spacing: 0.15em;
+  padding-top: 1rem;
+  border-top: 1px solid var(--sand);
+}
+
+.service-price small {
+  font-size: 0.7rem;
+  color: var(--bark-light);
+  margin-left: 0.5rem;
+}
+
+/* ── Gallery ── */
+.gallery {
+  background: var(--paper);
+  padding: 8rem 2rem 4rem;
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 200px 200px;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-item {
+  background-size: cover;
+  background-position: center;
+  background-color: var(--ivory);
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.gallery-item:hover {
+  transform: scale(1.02);
+  box-shadow: 0 20px 50px -15px rgba(45, 38, 32, 0.25);
+}
+
+.gallery-item:nth-child(1) {
+  grid-column: 1 / 3;
+  grid-row: 1 / 3;
+}
+
+.gallery-item:nth-child(2) {
+  grid-column: 3 / 4;
+  grid-row: 1 / 2;
+}
+
+.gallery-item:nth-child(3) {
+  grid-column: 4 / 5;
+  grid-row: 1 / 2;
+}
+
+.gallery-item:nth-child(4) {
+  grid-column: 3 / 5;
+  grid-row: 2 / 3;
+}
+
+@media (max-width: 700px) {
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 200px 200px 200px;
+  }
+  .gallery-item:nth-child(1) {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+  }
+  .gallery-item:nth-child(2) {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+  .gallery-item:nth-child(3) {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+  }
+  .gallery-item:nth-child(4) {
+    grid-column: 1 / 3;
+    grid-row: 3 / 4;
+  }
+}
+
+/* ── Concept (Quote/Story) ── */
+.concept {
+  background: var(--paper);
+  text-align: center;
+  padding: 8rem 2rem;
+}
+
+.concept-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.concept-quote {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+  font-weight: 300;
+  color: var(--ink);
+  line-height: 2.3;
+  letter-spacing: 0.15em;
+  margin-bottom: 3rem;
+}
+
+.concept-quote span {
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.concept-divider {
+  width: 40px;
+  height: 1px;
+  background: var(--sage);
+  margin: 0 auto 2rem;
+}
+
+.concept-text {
+  font-size: 0.9rem;
+  color: var(--bark);
+  line-height: 2.2;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+}
+
+/* ── Reviews ── */
+.reviews {
+  background: linear-gradient(180deg, var(--ivory) 0%, var(--sand) 100%);
+}
+
+.reviews-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.rating-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.5rem;
+  font-weight: 300;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.rating-info { text-align: left; }
+
+.rating-stars {
+  color: var(--gold);
+  font-size: 1.1rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 0.3rem;
+}
+
+.rating-source {
+  font-size: 0.78rem;
+  color: var(--bark-light);
+  letter-spacing: 0.1em;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.review {
+  background: var(--paper);
+  padding: 2.8rem;
+  position: relative;
+}
+
+.review::before {
+  content: '"';
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 5rem;
+  color: var(--sage-light);
+  position: absolute;
+  top: 1rem;
+  left: 1.5rem;
+  line-height: 1;
+}
+
+.review-text {
+  font-size: 0.9rem;
+  line-height: 2.1;
+  color: var(--bark);
+  font-weight: 300;
+  margin-bottom: 1.8rem;
+  padding-top: 1.5rem;
+  position: relative;
+}
+
+.review-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--sand);
+}
+
+.review-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--sage-light), var(--rose-light));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  color: white;
+  font-size: 0.9rem;
+}
+
+.review-name {
+  font-size: 0.85rem;
+  color: var(--ink);
+  font-weight: 400;
+}
+
+.review-stars {
+  color: var(--gold);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  margin-top: 0.2rem;
+}
+
+/* ── Access ── */
+.access {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.access-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.access .section-eyebrow { color: var(--sage-light); }
+.access .section-title { color: var(--paper); }
+.access .section-en { color: var(--bark-light); }
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  margin-top: 2rem;
+}
+
+.info-item {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 2rem;
+  padding-bottom: 1.8rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.info-item:last-child { border-bottom: none; }
+
+.info-key {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--sage-light);
+  padding-top: 0.2rem;
+}
+
+.info-val {
+  font-size: 0.9rem;
+  color: var(--paper);
+  line-height: 1.9;
+  font-weight: 300;
+}
+
+.info-val a {
+  color: var(--rose-light);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.info-val a:hover { color: var(--rose); }
+
+.info-note {
+  display: inline-block;
+  margin-top: 0.6rem;
+  font-size: 0.72rem;
+  color: var(--bark-light);
+  background: rgba(184, 153, 104, 0.12);
+  padding: 0.4rem 0.9rem;
+  border: 1px solid rgba(184, 153, 104, 0.25);
+}
+
+.map {
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  margin-top: 2rem;
+}
+
+.map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(0.3) contrast(0.95);
+}
+
+/* ── Footer ── */
+footer {
+  background: #1A1612;
+  padding: 4rem 2rem 2rem;
+  text-align: center;
+  color: var(--bark-light);
+}
+
+.footer-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  color: var(--paper);
+  margin-bottom: 0.5rem;
+}
+
+.footer-jp {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.4em;
+  margin-bottom: 2.5rem;
+  font-weight: 300;
+}
+
+.footer-divider {
+  width: 30px;
+  height: 1px;
+  background: var(--bark-light);
+  margin: 0 auto 2rem;
+  opacity: 0.5;
+}
+
+.footer-info {
+  font-size: 0.78rem;
+  line-height: 2;
+  margin-bottom: 2rem;
+  letter-spacing: 0.05em;
+}
+
+.footer-copy {
+  font-size: 0.7rem;
+  color: rgba(155, 134, 116, 0.4);
+  letter-spacing: 0.15em;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  nav { padding: 1rem 1.5rem; }
+  .nav-links { display: none; }
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-content { padding: 8rem 2rem 4rem; }
+  .hero-image { min-height: 60vh; }
+  .hero-meta { display: none; }
+  section { padding: 5rem 1.5rem; }
+  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .services-grid { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .access-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .info-item { grid-template-columns: 80px 1fr; gap: 1rem; }
+}
+
+/* ── Reveal ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">Flower Shop 來葉な<span>こはな</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reviews">Voice</a></li>
+    <li><a href="#access">Access</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-eyebrow">Dazaifu, Fukuoka</div>
+    <h1>Flower Shop<br>來葉な</h1>
+    <div class="hero-jp">こ は な</div>
+    <p class="hero-tagline">心をつなぐ、贈り物。</p>
+    <p class="hero-desc">
+      ひとつひとつのご要望に寄り添い、新鮮な花材で繊細にお作りする
+      オーダーメイドの花束とフラワーアレンジメント。<br>
+      予算に合わせて、心を込めた一点をお仕立ていたします。
+    </p>
+    <div class="hero-actions">
+      <a href="tel:092-925-8232" class="btn-primary">
+        ご予約・お問合せ
+      </a>
+      <a href="#services" class="btn-secondary">
+        商品を見る →
+      </a>
+    </div>
+  </div>
+  <div class="hero-image" style="background-image: url('images/hero.jpg');">
+    <div class="hero-meta">
+      <div class="hero-meta-label">Since</div>
+      <div class="hero-meta-value">通古賀の小さな花屋</div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image reveal" style="background-image: url('images/about.jpg');"></div>
+      <div class="about-content">
+        <div class="section-en reveal">About us</div>
+        <div class="section-eyebrow reveal">私たちについて</div>
+        <h2 class="section-title reveal">小さなお店から、<br>心を込めて。</h2>
+        
+        <p class="about-text reveal">
+          西鉄都府楼前駅から徒歩1分、通古賀の路地に佇む小さな花屋です。
+          お客様お一人おひとりのご予算やご要望、贈る相手やシーンを丁寧にお伺いし、
+          想いの伝わる一点をお仕立てします。
+        </p>
+        
+        <p class="about-quote reveal">
+          少ない花材でも美しく見えるよう、<br>
+          ラッピングひとつにも優しさが届くように。
+        </p>
+
+        <p class="about-text reveal">
+          初めての方も、贈り物に慣れていない方も、どうぞお気軽にご相談ください。
+          国家資格であるフラワー装飾技能士1級を持つ代表が、
+          季節の花を活かした一点物をお作りいたします。
+        </p>
+
+        <div class="cert-card reveal">
+          <div class="cert-seal">国家<br>資格</div>
+          <div class="cert-text">
+            <div class="cert-title">フラワー装飾技能士 1級</div>
+            <div class="cert-desc">国家資格を持つ代表が、確かな技術で<br>一つひとつ丁寧にお作りします</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="services">
+  <div class="container">
+    <div class="services-header">
+      <div class="section-en reveal">Our Services</div>
+      <div class="section-eyebrow reveal">商品とサービス</div>
+      <h2 class="section-title reveal">花を、贈る。花を、飾る。</h2>
+    </div>
+    
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-image" style="background-image: url('images/service1.jpg');"></div>
+        <div class="service-body">
+          <div class="service-number">— 01 —</div>
+          <h3>花束</h3>
+          <div class="service-en">Bouquet</div>
+          <p>
+            お誕生日、記念日、お祝いの場に。<br>
+            その方らしい色合いとボリュームで、<br>
+            想いの伝わる花束をお作りします。
+          </p>
+          <div class="service-price">
+            FROM ¥2,000 <small>ご予算ご相談ください</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-image" style="background-image: url('images/service2.jpg');"></div>
+        <div class="service-body">
+          <div class="service-number">— 02 —</div>
+          <h3>フラワーアレンジメント</h3>
+          <div class="service-en">Arrangement</div>
+          <p>
+            花瓶がなくてもそのまま飾れる<br>
+            当店一番人気の商品。<br>
+            お持ち帰りも、ご贈答にも。
+          </p>
+          <div class="service-price">
+            FROM ¥3,000 <small>ご予算ご相談ください</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-image" style="background-image: url('images/service3.jpg');"></div>
+        <div class="service-body">
+          <div class="service-number">— 03 —</div>
+          <h3>季節のリース</h3>
+          <div class="service-en">Seasonal Wreath</div>
+          <p>
+            季節の草花で編む、<br>
+            玄関やお部屋を彩る一点物。<br>
+            母の日・お盆など特別な日にも。
+          </p>
+          <div class="service-price">
+            ご予算ご相談ください
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="gallery">
+  <div class="container">
+    <div class="gallery-header">
+      <div class="section-en reveal">Gallery</div>
+      <div class="section-eyebrow reveal">お店の風景</div>
+      <h2 class="section-title reveal">花のある日常を、すこし。</h2>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" style="background-image: url('images/gallery1.jpg');"></div>
+      <div class="gallery-item reveal" style="background-image: url('images/gallery2.jpg');"></div>
+      <div class="gallery-item reveal" style="background-image: url('images/gallery3.jpg');"></div>
+      <div class="gallery-item reveal" style="background-image: url('images/gallery4.jpg');"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Concept -->
+<section class="concept">
+  <div class="concept-inner">
+    <div class="section-en reveal">Our Promise</div>
+    <p class="concept-quote reveal">
+      花は、ことばを超えて<br>
+      <span>心をつなぐ。</span>
+    </p>
+    <div class="concept-divider reveal"></div>
+    <p class="concept-text reveal">
+      予算が限られていても、慣れていなくても大丈夫。<br>
+      お電話でご相談いただければ、当日のご注文にもできる限りお応えします。<br>
+      長く美しく咲くように。受け取った方の笑顔まで、想像しながら。
+    </p>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="reviews">
+  <div class="container">
+    <div class="reviews-header">
+      <div class="section-en reveal">Customer Voice</div>
+      <div class="section-eyebrow reveal">お客さまの声</div>
+      <h2 class="section-title reveal">ご利用いただいたお客様より</h2>
+      
+      <div class="rating-row reveal">
+        <div class="rating-num">5.0</div>
+        <div class="rating-info">
+          <div class="rating-stars">★ ★ ★ ★ ★</div>
+          <div class="rating-source">Google Reviews · 12 reviews</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review reveal">
+        <p class="review-text">
+          初めて注文させていただきました。私が娘から注文を頼まれた為、お忙しい中、こちらの希望を何度も電話で対応していただきました。2,000円でこのクオリティ！素敵です！また利用させていただきます！
+        </p>
+        <div class="review-meta">
+          <div class="review-avatar">G</div>
+          <div>
+            <div class="review-name">Google ユーザー</div>
+            <div class="review-stars">★ ★ ★ ★ ★</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review reveal">
+        <p class="review-text">
+          早目の母の日の花束を急遽来店して作っていただきました。少ない花材でも綺麗に見えるように工夫してもらいました。ラッピングもただ巻くという感じでもなく全体的に優しい雰囲気になるようにカービングして配慮する姿が印象的でした。
+        </p>
+        <div class="review-meta">
+          <div class="review-avatar">M</div>
+          <div>
+            <div class="review-name">mica i さん</div>
+            <div class="review-stars">★ ★ ★ ★ ★</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review reveal">
+        <p class="review-text">
+          お店の外の雰囲気も私好みで検索して来店したのですがすでにいい予感が！花束の感じをお伝えしたらとっても丁寧に対応して下さり、お値段以上にステキな花束でお祝いの席で花束と撮影バッチリでした。
+        </p>
+        <div class="review-meta">
+          <div class="review-avatar">N</div>
+          <div>
+            <div class="review-name">norilyn さん</div>
+            <div class="review-stars">★ ★ ★ ★ ★</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review reveal">
+        <p class="review-text">
+          アレンジフラワーを当日予約しましたが、すごく丁寧に親切に対応して頂きました。お花の色と組合せがとても可愛く豪華でした。また、次もここでと思いました。
+        </p>
+        <div class="review-meta">
+          <div class="review-avatar">S</div>
+          <div>
+            <div class="review-name">se h* さん</div>
+            <div class="review-stars">★ ★ ★ ★ ★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Access -->
+<section id="access" class="access">
+  <div class="access-grid">
+    <div>
+      <div class="section-en reveal">Visit us</div>
+      <div class="section-eyebrow reveal">店舗のご案内</div>
+      <h2 class="section-title reveal">お店のご案内</h2>
+
+      <div class="info-list">
+        <div class="info-item reveal">
+          <div class="info-key">Address</div>
+          <div class="info-val">
+            〒818-0104<br>
+            福岡県太宰府市通古賀<br>
+            ３丁目１５−１２ 陶山第2ビル
+          </div>
+        </div>
+        <div class="info-item reveal">
+          <div class="info-key">Tel</div>
+          <div class="info-val">
+            <a href="tel:092-925-8232">092-925-8232</a>
+            <span class="info-note">お支払いは現金のみ</span>
+          </div>
+        </div>
+        <div class="info-item reveal">
+          <div class="info-key">Access</div>
+          <div class="info-val">西鉄天神大牟田線<br>「都府楼前駅」徒歩1分</div>
+        </div>
+        <div class="info-item reveal">
+          <div class="info-key">Order</div>
+          <div class="info-val">事前にお電話でのご予約がスムーズです<br>当日のご注文も可能な限りお応えします</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="map reveal">
+      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=130.5067%2C33.5128%2C130.5167%2C33.5188&layer=mapnik&marker=33.5158%2C130.5117" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-logo">Flower Shop 來葉な</div>
+  <div class="footer-jp">こはな</div>
+  <div class="footer-divider"></div>
+  <div class="footer-info">
+    福岡県太宰府市通古賀３丁目１５−１２ 陶山第2ビル<br>
+    Tel. 092-925-8232｜西鉄都府楼前駅 徒歩1分
+  </div>
+  <div class="footer-copy">© 2026 Flower Shop 來葉な. All rights reserved.</div>
+</footer>
+
+<script>
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 80);
+});
+
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), Math.min(i * 80, 400));
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+reveals.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
